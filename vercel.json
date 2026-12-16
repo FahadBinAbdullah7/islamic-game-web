@@ -1,0 +1,5 @@
+{
+  "cleanUrls": false,
+  "rewrites": [{ "source": "/app/:path((?!_expo/|assets/|icon-|manifest|favicon).*)", "destination": "/app/index.html" }],
+  "headers": [{ "source": "/app/_expo/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] }]
+}
