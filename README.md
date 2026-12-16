@@ -1,6 +1,6 @@
-# Arafah: Dhikr, Dua & Tasbih — website
+# Arafah Path: Dhikr & Dua — website
 
-Product page, privacy policy and the web version of the Arafah app.
+Product page, privacy policy and the web version of the Arafah Path app.
 Live at https://arafah-dhikr-dua-tasbih.vercel.app/ (deployed on Vercel).
 
 - `/` — product page
