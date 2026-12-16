@@ -1,0 +1,14 @@
+{
+  "name": "Arafah: Dhikr, Dua & Tasbih",
+  "short_name": "Arafah",
+  "description": "Dhikr after every prayer, authentic duas for your day, and gentle prayer reminders.",
+  "start_url": "/islamic-game-web/app/",
+  "scope": "/islamic-game-web/app/",
+  "display": "standalone",
+  "background_color": "#02040c",
+  "theme_color": "#02040c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
